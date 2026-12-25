@@ -416,6 +416,7 @@
 | monomenu    | [Telegram](https://t.me/monodashboardbot)   |        |         |                                    |
 | Xtontracker | [Telegram](https://t.me/xtontracker)        |        |         | [Website](https://xtontracker.com) |
 | MugglePay   | [Telegram](https://t.me/mugglechatbot)      | [GitHub](https://github.com/mugglepay) | [Twitter](https://twitter.com/paymuggle)        | [Website](https://ton.mugglepay.com/)       |
+| Paykub      | [Telegram](https://t.me/jobjab123)          | [GitHub](https://github.com/jobjab-dev/paykub-webhook-examples) | [Twitter](https://x.com/jobjab_eth)             | [Website](https://paykub.org)               |
 
 ## Marketplaces
 
@@ -521,6 +522,7 @@
 | Xtontracker | [Telegram](https://t.me/xtontracker) |                                            |                                             | [Website](https://xtontracker.com)  |
 | Tonation.me | [Telegram](https://t.me/tonationme)     |                                            | [Twitter](https://twitter.com/tonationme) | [Website](https://tonation.me)      |
 | MugglePay   | [Telegram](https://t.me/mugglechatbot)      | [GitHub](https://github.com/mugglepay) | [Twitter](https://twitter.com/paymuggle)        | [Website](https://ton.mugglepay.com/)       |
+| Paykub      | [Telegram](https://t.me/jobjab123)          | [GitHub](https://github.com/jobjab-dev/paykub-webhook-examples) | [Twitter](https://x.com/jobjab_eth)             | [Website](https://paykub.org)               |
 
 ## App Store
 
